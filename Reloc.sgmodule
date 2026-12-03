@@ -1,5 +1,5 @@
 #!name=Reloc虚拟定位
-#!desc=Apple定位域名
+#!desc=Apple拦截域名
 [Rule]
 DOMAIN,gs-loc.apple.com,REJECT
 DOMAIN,gs-loc-cn.apple.com,REJECT
