@@ -1,0 +1,29 @@
+#!name=快手IP归属地
+#!desc=社交软件
+
+[Rule]
+
+# 视频及图片CDN直连
+DOMAIN-SUFFIX,kwimgs.com,DIRECT
+DOMAIN-SUFFIX,kwaicdn.com,DIRECT
+DOMAIN-SUFFIX,ndcimgs.com,DIRECT
+DOMAIN-SUFFIX,yximgs.com,DIRECT
+DOMAIN-SUFFIX,ks-live.com,DIRECT
+
+# 直播直连
+DOMAIN-SUFFIX,ks-live.com,DIRECT
+DOMAIN-KEYWORD,live-stream,DIRECT
+
+# 评论、账号信息及作品发布代理
+DOMAIN-SUFFIX,gifshow.com,PROXY
+DOMAIN-SUFFIX,ksapisrv.com,PROXY
+DOMAIN-SUFFIX,kuaishou.com,PROXY
+DOMAIN-SUFFIX,kuaishou.cn,PROXY
+
+# 快手相关业务域名代理
+DOMAIN-SUFFIX,inkuai.com,PROXY
+DOMAIN-SUFFIX,inkwai.com,PROXY
+DOMAIN-SUFFIX,kskwai.com,PROXY
+DOMAIN-SUFFIX,kspkg.com,PROXY
+DOMAIN-SUFFIX,kuaishouapps.com,PROXY
+DOMAIN-SUFFIX,kuaishouzt.com,PROXY
